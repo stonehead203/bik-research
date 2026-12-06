@@ -1,19 +1,19 @@
 {
   "source": "Toss Securities static stock icon URL pattern",
-  "generatedAt": "2026-11-29T18:52:35.168487+00:00",
-  "startedAt": "2026-11-29T18:49:56.394770+00:00",
+  "generatedAt": "2026-12-06T18:52:56.678527+00:00",
+  "startedAt": "2026-12-06T18:50:14.149910+00:00",
   "mode": "full",
-  "universe": 2771,
-  "iconsAvailable": 2607,
+  "universe": 2770,
+  "iconsAvailable": 2606,
   "missing": 164,
-  "orphaned": 33,
-  "attempted": 2771,
+  "orphaned": 34,
+  "attempted": 2770,
   "downloaded": 0,
-  "updated": 6,
-  "unchanged": 2601,
+  "updated": 4,
+  "unchanged": 2602,
   "skipped": 0,
-  "total": 2771,
-  "ok": 2607,
+  "total": 2770,
+  "ok": 2606,
   "failed": 164,
   "items": [
     {
@@ -191,28 +191,6 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0132G0.png"
     },
     {
-      "symbol": "0153R0",
-      "name": "바로팜",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 1305,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0153R0.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/0153R0.png"
-    },
-    {
-      "symbol": "0162D0",
-      "name": "동원파츠",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 2414,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0162D0.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/0162D0.png"
-    },
-    {
       "symbol": "0175C0",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0175C0.png",
@@ -261,10 +239,38 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0230E0.png"
     },
     {
+      "symbol": "0231Y0",
+      "ok": false,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0231Y0.png",
+      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0231Y0.png"
+    },
+    {
+      "symbol": "032620",
+      "name": "GC메디아이",
+      "market": "코스닥",
+      "ok": true,
+      "updated": true,
+      "downloaded": false,
+      "bytes": 7266,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-032620.png",
+      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/032620.png"
+    },
+    {
       "symbol": "052960",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-052960.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-052960.png"
+    },
+    {
+      "symbol": "058970",
+      "name": "엠로",
+      "market": "코스닥",
+      "ok": true,
+      "updated": true,
+      "downloaded": false,
+      "bytes": 2630,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-058970.png",
+      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/058970.png"
     },
     {
       "symbol": "059180",
@@ -295,17 +301,6 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-086220.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-086220.png"
-    },
-    {
-      "symbol": "086710",
-      "name": "선진뷰티사이언스",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 7676,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-086710.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/086710.png"
     },
     {
       "symbol": "092590",
@@ -474,6 +469,17 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-202960.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-202960.png"
+    },
+    {
+      "symbol": "205500",
+      "name": "원",
+      "market": "코스닥",
+      "ok": true,
+      "updated": true,
+      "downloaded": false,
+      "bytes": 10284,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-205500.png",
+      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/205500.png"
     },
     {
       "symbol": "206950",
@@ -758,6 +764,17 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-302920.png"
     },
     {
+      "symbol": "309930",
+      "name": "온길 넥스트",
+      "market": "코스닥",
+      "ok": true,
+      "updated": true,
+      "downloaded": false,
+      "bytes": 5322,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-309930.png",
+      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/309930.png"
+    },
+    {
       "symbol": "311060",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-311060.png",
@@ -836,17 +853,6 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-351020.png"
     },
     {
-      "symbol": "351320",
-      "name": "넥사다이내믹스",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 4800,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-351320.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/351320.png"
-    },
-    {
       "symbol": "354390",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-354390.png",
@@ -887,12 +893,6 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-403810.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-403810.png"
-    },
-    {
-      "symbol": "413300",
-      "ok": false,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-413300.png",
-      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-413300.png"
     },
     {
       "symbol": "413640",
@@ -1015,17 +1015,6 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-492220.png"
     },
     {
-      "symbol": "493410",
-      "name": "넥스아이",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 2369,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-493410.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/493410.png"
-    },
-    {
       "symbol": "493790",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-493790.png",
@@ -1036,17 +1025,6 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-495810.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-495810.png"
-    },
-    {
-      "symbol": "495910",
-      "name": "이에스티",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 18894,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-495910.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/495910.png"
     },
     {
       "symbol": "496070",
