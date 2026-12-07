@@ -1,20 +1,20 @@
 {
   "source": "Toss Securities static stock icon URL pattern",
-  "generatedAt": "2026-12-06T18:52:56.678527+00:00",
-  "startedAt": "2026-12-06T18:50:14.149910+00:00",
-  "mode": "full",
-  "universe": 2770,
-  "iconsAvailable": 2606,
-  "missing": 164,
-  "orphaned": 34,
-  "attempted": 2770,
-  "downloaded": 0,
-  "updated": 4,
-  "unchanged": 2602,
+  "generatedAt": "2026-12-07T23:49:48.798410+00:00",
+  "startedAt": "2026-12-07T23:49:31.281759+00:00",
+  "mode": "missing",
+  "universe": 2768,
+  "iconsAvailable": 2605,
+  "missing": 163,
+  "orphaned": 36,
+  "attempted": 164,
+  "downloaded": 1,
+  "updated": 0,
+  "unchanged": 0,
   "skipped": 0,
-  "total": 2770,
-  "ok": 2606,
-  "failed": 164,
+  "total": 164,
+  "ok": 1,
+  "failed": 163,
   "items": [
     {
       "symbol": "0004Y0",
@@ -240,37 +240,20 @@
     },
     {
       "symbol": "0231Y0",
-      "ok": false,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0231Y0.png",
-      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0231Y0.png"
-    },
-    {
-      "symbol": "032620",
-      "name": "GC메디아이",
+      "name": "신영스팩12호",
       "market": "코스닥",
       "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 7266,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-032620.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/032620.png"
+      "updated": false,
+      "downloaded": true,
+      "bytes": 2980,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0231Y0.png",
+      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/0231Y0.png"
     },
     {
       "symbol": "052960",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-052960.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-052960.png"
-    },
-    {
-      "symbol": "058970",
-      "name": "엠로",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 2630,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-058970.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/058970.png"
     },
     {
       "symbol": "059180",
@@ -469,17 +452,6 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-202960.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-202960.png"
-    },
-    {
-      "symbol": "205500",
-      "name": "원",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 10284,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-205500.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/205500.png"
     },
     {
       "symbol": "206950",
@@ -762,17 +734,6 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-302920.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-302920.png"
-    },
-    {
-      "symbol": "309930",
-      "name": "온길 넥스트",
-      "market": "코스닥",
-      "ok": true,
-      "updated": true,
-      "downloaded": false,
-      "bytes": 5322,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-309930.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/309930.png"
     },
     {
       "symbol": "311060",
