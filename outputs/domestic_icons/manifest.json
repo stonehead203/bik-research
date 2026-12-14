@@ -1,20 +1,20 @@
 {
   "source": "Toss Securities static stock icon URL pattern",
-  "generatedAt": "2026-12-07T23:49:48.798410+00:00",
-  "startedAt": "2026-12-07T23:49:31.281759+00:00",
-  "mode": "missing",
-  "universe": 2768,
+  "generatedAt": "2026-12-14T02:11:08.995239+00:00",
+  "startedAt": "2026-12-14T02:07:59.647374+00:00",
+  "mode": "full",
+  "universe": 2771,
   "iconsAvailable": 2605,
-  "missing": 163,
+  "missing": 166,
   "orphaned": 36,
-  "attempted": 164,
-  "downloaded": 1,
-  "updated": 0,
-  "unchanged": 0,
+  "attempted": 2771,
+  "downloaded": 0,
+  "updated": 1,
+  "unchanged": 2604,
   "skipped": 0,
-  "total": 164,
-  "ok": 1,
-  "failed": 163,
+  "total": 2771,
+  "ok": 2605,
+  "failed": 166,
   "items": [
     {
       "symbol": "0004Y0",
@@ -87,6 +87,12 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0077H0.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0077H0.png"
+    },
+    {
+      "symbol": "0091L0",
+      "ok": false,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0091L0.png",
+      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0091L0.png"
     },
     {
       "symbol": "0091W0",
@@ -191,6 +197,12 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0132G0.png"
     },
     {
+      "symbol": "0159C0",
+      "ok": false,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0159C0.png",
+      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0159C0.png"
+    },
+    {
       "symbol": "0175C0",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0175C0.png",
@@ -233,27 +245,33 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0222E0.png"
     },
     {
+      "symbol": "0227D0",
+      "ok": false,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0227D0.png",
+      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0227D0.png"
+    },
+    {
       "symbol": "0230E0",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0230E0.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-0230E0.png"
     },
     {
-      "symbol": "0231Y0",
-      "name": "신영스팩12호",
-      "market": "코스닥",
-      "ok": true,
-      "updated": false,
-      "downloaded": true,
-      "bytes": 2980,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-0231Y0.png",
-      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/0231Y0.png"
-    },
-    {
       "symbol": "052960",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-052960.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-052960.png"
+    },
+    {
+      "symbol": "058970",
+      "name": "엠로",
+      "market": "코스닥",
+      "ok": true,
+      "updated": true,
+      "downloaded": false,
+      "bytes": 2815,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-058970.png",
+      "path": "/home/runner/work/bik-research/bik-research/outputs/domestic_icons/058970.png"
     },
     {
       "symbol": "059180",
@@ -592,12 +610,6 @@
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-236340.png"
     },
     {
-      "symbol": "238500",
-      "ok": false,
-      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-238500.png",
-      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-238500.png"
-    },
-    {
       "symbol": "238540",
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-238540.png",
@@ -650,6 +662,12 @@
       "ok": false,
       "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-258050.png",
       "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-258050.png"
+    },
+    {
+      "symbol": "258890",
+      "ok": false,
+      "url": "https://static.toss.im/png-icons/securities/icn-sec-fill-258890.png",
+      "error": "403 Client Error: Forbidden for url: https://static.toss.im/png-icons/securities/icn-sec-fill-258890.png"
     },
     {
       "symbol": "260870",
